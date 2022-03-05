@@ -26,6 +26,8 @@ oder das ROS Package https://github.com/RobDos/Tritech-Micron-Driver (Noetic)
 
 Das Script [getUsbPort](https://github.com/Vincent1334/BlueROV2-ROS/blob/main/getUsbPort.bash) kann euch dabei helfen, den richtigen Port des RS232-Adapters zu finden.
 
+Überprüfen Sie die Standart Baudrate (115200).
+
 Wenn dem ROS-Node der Zugriff auf den Port verweigert wird, kann folgender Befehl helfen.
 ```
 sudo chmod 0777 /dev/ttyUSB0
