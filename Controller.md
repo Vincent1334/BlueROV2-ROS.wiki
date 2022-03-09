@@ -5,7 +5,9 @@
 # Channels
 
 in Fahrtrichtung:
+```
 Channel 5 -- Servo oben rechts
 Channel 6 -- Servo oben links
 Channel 7 -- Licht
 Channel 8 -- Kamera
+```
