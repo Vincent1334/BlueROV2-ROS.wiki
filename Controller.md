@@ -11,3 +11,18 @@ Channel 6 -- Servo oben links
 Channel 7 -- Licht
 Channel 8 -- Kamera
 ```
+
+# Tastenbelegung für ROS
+```
+Mode -- wechselt zwischen "armed" und "disarmed"
+```
+
+### Tastenbelegung für "armed"
+```
+
+```
+ 
+### Tastenbelegung für "disarmed"
+```
+
+``` 
