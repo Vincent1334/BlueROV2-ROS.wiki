@@ -2,19 +2,17 @@
 
 ![Tastenbelegung Controller](https://user-images.githubusercontent.com/94629919/157477649-d0ae2f12-385c-47ee-8f7c-a4c6f25d862e.PNG)
 
-# Channels
-
-in Fahrtrichtung:
+# ROS joy.buttons:
 ```
-Channel 5 -- Servo oben rechts
-Channel 6 -- Servo oben links
-Channel 7 -- Licht
-Channel 8 -- Kamera
-```
-
-# Tastenbelegung für ROS
-```
-Mode -- wechselt zwischen "armed" und "disarmed"
+**Index - Button - Funktion**
+0 - A
+1 - B
+2 - X
+3 - Y
+4 - LB - Licht dunkler
+5 - RB - Licht heller
+6 - back
+7 - start
 ```
 
 ### Tastenbelegung für "armed"
