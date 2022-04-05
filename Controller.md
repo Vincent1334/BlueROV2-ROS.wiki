@@ -14,6 +14,8 @@
 5 - RB - Licht heller
 6 - back
 7 - start
+8 - Linker Stick reindrücken
+9 - Rechter Stick reindrücken
 ```
 **Index - Axis - Funktion (Werte 1 ist oben / rechts , -1 ist unten / links)**  
 
