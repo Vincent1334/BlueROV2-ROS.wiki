@@ -13,6 +13,15 @@
 5 - RB - Licht heller
 6 - back
 7 - start
+
+**Index - Axis - Funktion**
+*Axen - Werte 1 ist oben / rechts , -1 ist unten / links*
+_Rechter Stick_
+4 - Horizontal 
+5 - Vertical 
+_D-Pad / Steuerkreuz_
+6 -  Horizontal
+7 - Vertical
 ```
 
 ### Tastenbelegung für "armed"
